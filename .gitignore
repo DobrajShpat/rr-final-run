@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+ecg_visualizations/
+output-data/
+*.parquet
+.DS_Store
